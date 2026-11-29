@@ -25,7 +25,7 @@ Microservices · Distributed systems · Integrations · Automation
 ### A few things I’m building
 
 - 🟣 **[SamloryxOS](https://samloryx.co.za)** — Business operations, simpler workflows, and AI-powered automation.
-- 🔵 **[Nabor](www.nabor.co.za)** — A marketplace connecting people with local service providers.
+- 🔵 **[Nabor](https://nabor.co.za)** — A marketplace connecting people with local service providers.
 - 🟠 **[Samloryx Consultancy](https://samloryxconsultancy.co.za)** — Founded in 2022. Custom software, integrations, and digital solutions.
 
 <div align="center">
